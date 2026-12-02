@@ -1,8 +1,9 @@
-GitHub Pages 更新手順
-ZIPを展開し、index.html、style.css、app.js、data フォルダをリポジトリの直下にアップロードしてください。
-UPLOAD.txtは登録不要です。既存README.mdは削除不要です。
-公開URL: https://hiesousou.github.io/fe-study/
-収録: 解説付き356語・四択712問・シラバス自動抽出一覧2991件。
-新規解説216語。全用語の解説は未完成。解説は独自作成で公式問題ではありません。
-同一URL・保存キーと既存IDを維持。更新前のバックアップを推奨。
-ローカルのHTML直接起動ではJSONを読み込めない場合があります。
+資格 Study Ver.0.5 — 更新方法
+1. 旧版の設定から学習データをバックアップする。
+2. ZIPを展開し、index.html、style.css、app.js、charts.js、dataフォルダを既存の fe-study リポジトリのルートにアップロードする。UPLOAD.txt と DEVELOPMENT.md は任意。
+3. Commit changes。GitHub Pagesの既存設定は変更不要。公開完了後、https://hiesousou.github.io/fe-study/ を開き直す。
+4. 資格一覧で基本情報の星をオンにする。起動時に開く資格を選択することも可能。右上の一覧ボタンで切り替え可能。
+5. 旧版と同じオリジン・ブラウザなら旧保存キー fe-study-prototype-v1 から初回移行する設計。元データは削除しない。移行後は新キーを優先。iPhoneのSafariとホーム画面アプリ間は保存領域が異なる場合がある。
+6. 以前の data/technology.json 等は参照されなくなるが、削除不要。新しい data/fe/ 内のファイルを使用する。
+7. 簿記3級・2級は準備中。学習データはまだ登録していない。
+注意: PWA/オフライン未対応。ブラウザでの動作試験は環境制限により未完了。構文・データ整合性検査済み。実機で確認のこと。
