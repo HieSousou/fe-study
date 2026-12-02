@@ -1,0 +1,8 @@
+GitHub Pages 更新手順
+ZIPを展開し、index.html、style.css、app.js、data フォルダをリポジトリの直下にアップロードしてください。
+UPLOAD.txtは登録不要です。既存README.mdは削除不要です。
+公開URL: https://hiesousou.github.io/fe-study/
+収録: 解説付き356語・四択712問・シラバス自動抽出一覧2991件。
+新規解説216語。全用語の解説は未完成。解説は独自作成で公式問題ではありません。
+同一URL・保存キーと既存IDを維持。更新前のバックアップを推奨。
+ローカルのHTML直接起動ではJSONを読み込めない場合があります。
